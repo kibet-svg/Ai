@@ -1,0 +1,5 @@
+{
+  "name": "AI Personality & Career Guide",
+  "description": "An AI-powered application that determines your 16-type MBTI personality through a series of questions, then suggests suitable careers and side hustles based on your profile, presenting the results in a modern dashboard.",
+  "requestFramePermissions": []
+}
